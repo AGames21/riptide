@@ -1,0 +1,4 @@
+dist/
+riptide-config.txt
+riptide-error.txt
+*.log
